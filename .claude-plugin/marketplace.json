@@ -7,12 +7,12 @@
     {
       "name": "logseq-brain",
       "description": "Persistent memory for Claude using a dedicated Logseq graph. Save and load project context, decisions, and progress across sessions and devices.",
-      "version": "0.12.2",
+      "version": "0.13.0",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/jame581/LogseqBrain.git",
         "path": "plugin",
-        "sha": "a73ab66a0229294cf51d8a442b81dc5219008426"
+        "sha": "9c0325871c7f939b2e8e87ec157c48c29e3d3c81"
       },
       "author": {
         "name": "Jan Mesarc"
